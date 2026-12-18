@@ -25,6 +25,14 @@ The [`library/`](library/) directory groups studies and artifacts by project or 
 - [`library/retail-one/`](library/retail-one/) - retail operations, WMS, integrations, DDD, fulfillment, inventory, and logistics
 - [`library/university-one/`](library/university-one/) - university solution and data architecture studies, context material, and an HTML artifact
 
+Templates:
+
+- [`library/apliance-repair-one/`](library/apliance-repair-one/demo-legacy-erp.html)
+- [`library/gateway-one/`](library/gateway-one/sistema-confianca.md)
+- [`library/gateway-one/`](library/gateway-one/sistema-integracao.md)
+- [`library/gateway-one/`](library/gateway-one/sistema-vitrine-operacao.md)
+- [`library/gateway-one/`](library/gateway-one/demo-vitrine-operacoes.md) - dashboard
+
 Some entry points:
 
 - [Software Architecture for Insurance on AWS](library/insurance-one/software-architecture-insurance-aws-cloud.md)
