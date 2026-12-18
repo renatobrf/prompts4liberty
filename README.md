@@ -27,11 +27,11 @@ The [`library/`](library/) directory groups studies and artifacts by project or 
 
 Templates:
 
-- [`library/apliance-repair-one/`](library/apliance-repair-one/demo-legacy-erp.html)
-- [`library/gateway-one/`](library/gateway-one/sistema-confianca.md)
-- [`library/gateway-one/`](library/gateway-one/sistema-integracao.md)
-- [`library/gateway-one/`](library/gateway-one/sistema-vitrine-operacao.md)
-- [`library/gateway-one/`](library/gateway-one/demo-vitrine-operacoes.md) - dashboard
+- [`library/apliance-repair-one/demo-legacy-erp`](library/apliance-repair-one/demo-legacy-erp.html)
+- [`library/gateway-one/sistema-confianca`](library/gateway-one/sistema-confianca.html)
+- [`library/gateway-one/sistema-integracao`](library/gateway-one/sistema-integracao.html)
+- [`library/gateway-one/sistema-vitrine-operacao`](library/gateway-one/sistema-vitrine-operacao.html)
+- [`library/gateway-one/demo-vitrine-operacoes`](library/gateway-one/demo-vitrine-operacoes.html) - dashboard
 
 Some entry points:
 
